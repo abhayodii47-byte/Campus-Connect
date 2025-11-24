@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Campus Connect</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Campus Connect</a>
+      <nav class="main-nav">
+        <a href="index.html">About</a>
+        <a href="activities.html">Activities</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="members.html">Members</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <button class="nav-toggle" aria-hidden="true">☰</button>
+    </div>
+  </header>
+
+  <main class="container contact-page">
+    <h1>Contact Us</h1>
+    <p class="lead">Questions? Event proposals? Want to join? Reach out using the form below or contact via email/phone.</p>
+
+    <div class="contact-grid">
+      <form class="contact-form" action="" method="post" onsubmit="return false;">
+        <!-- This is a static form. To make it functional, hook it to a backend or services like Formspree/Mailto. -->
+        <label for="name">Name</label>
+        <input id="name" name="name" required>
+
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+
+        <label for="subject">Subject</label>
+        <input id="subject" name="subject" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="6" required></textarea>
+
+        <div class="form-actions">
+          <button class="btn" type="submit">Send Message</button>
+          <a class="btn muted" href="mailto:club@example.edu">Or email us</a>
+        </div>
+
+      </form>
+
+      <aside class="contact-info">
+        <h3>Contact Info</h3>
+        <p><strong>Email:</strong> <a href="mailto:club@example.edu">club@example.edu</a></p>
+        <p><strong>Phone:</strong> +91 91040 XXXXX</p>
+        <p><strong>Address:</strong>Room 12, Students' Activity Center, Example University</p>
+
+        <h4>Office Hours</h4>
+        <p>Mon — Fri: 10:00 — 17:00</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2025 Campus Connect.</p>
+    </div>
+  </footer>
+</body>
+</html>
